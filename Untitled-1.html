@@ -1,0 +1,1007 @@
+
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lumea Voleiului - reguli, poziții, tehnici și informații despre volei.">
+<title>Lumea Voleiului</title>
+
+<style>
+:root {
+    --blue: #1565c0;
+    --dark-blue: #0d47a1;
+    --light-blue: #e3f2fd;
+    --background: #eef6ff;
+    --white: #ffffff;
+    --orange: #ff9800;
+    --text: #263238;
+    --shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ANTET */
+header {
+    background: linear-gradient(135deg, var(--dark-blue), var(--blue));
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin-bottom: 18px;
+}
+
+/* MENIU */
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 10px 18px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.18);
+    color: #ffcc00;
+}
+
+/* BANNER */
+.hero {
+    text-align: center;
+    color: white;
+    padding: 65px 20px;
+    background:
+        linear-gradient(rgba(13,71,161,0.88), rgba(21,101,192,0.85)),
+        url("https://images.unsplash.com/photo-1592656094267-764a45160876?auto=format&fit=crop&w=1400&q=80")
+        center/cover no-repeat;
+}
+
+.hero h2 {
+    font-size: clamp(30px, 6vw, 48px);
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    font-size: 19px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #e87500;
+    transform: translateY(-3px);
+}
+
+/* SECTIUNI */
+.content {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.content h2 {
+    text-align: center;
+    color: var(--dark-blue);
+    font-size: clamp(25px, 4vw, 34px);
+    margin-bottom: 12px;
+}
+
+.intro {
+    max-width: 750px;
+    margin: 0 auto 28px;
+    text-align: center;
+    color: #455a64;
+    font-size: 17px;
+}
+
+/* CARDURI */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 22px;
+}
+
+.card {
+    background: var(--white);
+    flex: 1 1 270px;
+    max-width: 360px;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-text {
+    padding: 22px;
+}
+
+.card h3 {
+    color: var(--blue);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+/* GHID PRACTIC */
+.guide-card {
+    background: white;
+    flex: 1 1 300px;
+    max-width: 540px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    padding: 22px;
+    transition: transform 0.3s;
+}
+
+.guide-card:hover {
+    transform: translateY(-5px);
+}
+
+.guide-card h3 {
+    color: var(--blue);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.guide-card p {
+    margin-bottom: 12px;
+}
+
+.diagram {
+    width: 100%;
+    margin: 15px auto;
+    padding: 10px;
+    background: var(--light-blue);
+    border-radius: 10px;
+}
+
+.diagram svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.steps {
+    padding-left: 22px;
+    margin: 12px 0;
+}
+
+.steps li {
+    margin-bottom: 8px;
+}
+
+.tip {
+    background: #fff4df;
+    border-left: 5px solid var(--orange);
+    border-radius: 7px;
+    padding: 13px;
+    margin-top: 15px;
+}
+
+.tip strong {
+    color: #9a5700;
+}
+
+/* INFORMATII SUPLIMENTARE */
+.info-box {
+    background: white;
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 28px;
+    border-left: 6px solid var(--orange);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.info-box h3 {
+    color: var(--blue);
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    margin-bottom: 10px;
+}
+
+/* TABEL ANALIZA SI OPTIMIZAREA SITE-ULUI */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.analysis-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.analysis-table th {
+    background: var(--dark-blue);
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+}
+
+.analysis-table td {
+    padding: 16px;
+    border-bottom: 1px solid #d6e4f0;
+    vertical-align: top;
+    font-size: 15px;
+}
+
+.analysis-table tr:nth-child(even) {
+    background: var(--light-blue);
+}
+
+.analysis-table tr:hover {
+    background: #d2e8fa;
+}
+
+.analysis-table td:first-child {
+    font-weight: bold;
+    color: var(--dark-blue);
+    min-width: 150px;
+}
+
+.analysis-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* SUBSOL */
+footer {
+    background: var(--dark-blue);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+    }
+
+    .hero {
+        padding: 90px 25px;
+    }
+
+    .content {
+        padding: 25px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .hero {
+        padding: 110px 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .guide-card {
+        padding: 15px;
+    }
+
+    .diagram {
+        padding: 5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏐 Lumea Voleiului</h1>
+
+    <nav aria-label="Navigarea principală">
+        <a href="#acasa">Acasă</a>
+        <a href="#reguli">Reguli</a>
+        <a href="#pozitii">Poziții și tehnici</a>
+        <a href="#beneficii">Beneficii</a>
+        <a href="#despre">Despre volei</a>
+        <a href="#analiza">Analiza site-ului</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- BANNER -->
+<section class="hero" id="acasa">
+    <h2>Bine ai venit în lumea voleiului!</h2>
+
+    <p>
+        Voleiul este un sport dinamic, plin de energie,
+        care îmbină viteza, atenția, tehnica și lucrul în echipă.
+        Descoperă regulile, pozițiile și frumusețea acestui joc!
+    </p>
+
+    <a href="#reguli" class="button">Descoperă voleiul</a>
+</section>
+
+<!-- REGULI -->
+<section class="content" id="reguli">
+    <h2>Regulile de bază ale voleiului</h2>
+
+    <p class="intro">
+        Pentru a juca volei corect, participanții trebuie să respecte
+        câteva reguli importante. Acestea asigură desfășurarea
+        corectă și echilibrată a meciului.
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <img
+                src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?auto=format&fit=crop&w=700&q=80"
+                alt="Jucători de volei pe teren"
+                loading="lazy">
+
+            <div class="card-text">
+                <h3>6 jucători</h3>
+                <p>
+                    Fiecare echipă are câte șase jucători pe teren.
+                    Trei se află în față și trei în spate.
+                    Toți trebuie să colaboreze pentru a câștiga puncte.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img
+                src="https://images.unsplash.com/photo-1592656094267-764a45160876?auto=format&fit=crop&w=700&q=80"
+                alt="Minge de volei în timpul jocului"
+                loading="lazy">
+
+            <div class="card-text">
+                <h3>Maximum 3 atingeri</h3>
+                <p>
+                    O echipă poate atinge mingea de maximum trei ori
+                    înainte de a o trimite peste fileu. De obicei,
+                    mingea este preluată, ridicată și atacată.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img
+                src="https://s1.significados.com/foto/red-de-una-pista-de-voleibol-en-perspectiva.jpg?class=article"
+                alt="Plasa care separă cele două echipe pe terenul de volei"
+                loading="lazy">
+
+            <div class="card-text">
+                <h3>Fileul</h3>
+                <p>
+                    Fileul separă cele două echipe. Jucătorii încearcă
+                    să trimită mingea în terenul advers, astfel încât
+                    adversarii să nu o poată returna corect.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- POZIȚII ȘI TEHNICI -->
+<section class="content" id="pozitii">
+
+    <h2>Pozițiile și tehnicile corecte în volei</h2>
+
+    <p class="intro">
+        Pentru a juca volei corect, trebuie să cunoaștem pozițiile
+        jucătorilor, rotația, comunicarea și tehnicile de bază.
+        Fiecare jucător are un rol important în echipă.
+    </p>
+
+    <div class="cards">
+
+        <!-- POZITII PE TEREN -->
+        <article class="guide-card">
+
+            <h3>1. Pozițiile jucătorilor pe teren</h3>
+
+            <p>
+                În volei, fiecare echipă are șase jucători.
+                Trei se află în zona din față, aproape de fileu,
+                iar ceilalți trei se află în zona din spate.
+            </p>
+
+            <div class="diagram">
+                <svg viewBox="0 0 500 390"
+                     role="img"
+                     aria-label="Teren de volei cu șase poziții">
+
+                    <rect x="35" y="35" width="430" height="320"
+                          rx="8" fill="#43a047"
+                          stroke="white" stroke-width="5"/>
+
+                    <line x1="35" y1="195" x2="465" y2="195"
+                          stroke="white" stroke-width="6"/>
+
+                    <line x1="35" y1="115" x2="465" y2="115"
+                          stroke="white" stroke-width="3"/>
+
+                    <line x1="35" y1="275" x2="465" y2="275"
+                          stroke="white" stroke-width="3"/>
+
+                    <text x="250" y="25" text-anchor="middle"
+                          font-size="16" fill="#0d47a1"
+                          font-weight="bold">ZONA ADVERSĂ</text>
+
+                    <text x="250" y="380" text-anchor="middle"
+                          font-size="16" fill="#0d47a1"
+                          font-weight="bold">ECHIPA NOASTRĂ</text>
+
+                    <g fill="#ff9800" stroke="white" stroke-width="3">
+                        <circle cx="110" cy="75" r="27"/>
+                        <circle cx="250" cy="75" r="27"/>
+                        <circle cx="390" cy="75" r="27"/>
+                        <circle cx="110" cy="315" r="27"/>
+                        <circle cx="250" cy="315" r="27"/>
+                        <circle cx="390" cy="315" r="27"/>
+                    </g>
+
+                    <g fill="white" font-size="23"
+                       font-weight="bold" text-anchor="middle">
+                        <text x="110" y="83">4</text>
+                        <text x="250" y="83">3</text>
+                        <text x="390" y="83">2</text>
+                        <text x="110" y="323">5</text>
+                        <text x="250" y="323">6</text>
+                        <text x="390" y="323">1</text>
+                    </g>
+
+                </svg>
+            </div>
+
+            <p><strong>Semnificația pozițiilor:</strong></p>
+
+            <ul class="steps">
+                <li><strong>Poziția 1:</strong> spate-dreapta – zona de serviciu.</li>
+                <li><strong>Poziția 2:</strong> față-dreapta – atac și blocaj.</li>
+                <li><strong>Poziția 3:</strong> față-centru – blocaj și atac rapid.</li>
+                <li><strong>Poziția 4:</strong> față-stânga – atac și blocaj.</li>
+                <li><strong>Poziția 5:</strong> spate-stânga – apărare și preluare.</li>
+                <li><strong>Poziția 6:</strong> spate-centru – apărare și preluare.</li>
+            </ul>
+
+            <div class="tip">
+                <strong>Important:</strong>
+                Jucătorii trebuie să respecte ordinea pozițiilor
+                în momentul serviciului. După lovirea serviciului,
+                se pot deplasa către rolurile lor tactice.
+            </div>
+
+        </article>
+
+        <!-- ROTATIA -->
+        <article class="guide-card">
+
+            <h3>2. Cum se face rotația jucătorilor?</h3>
+
+            <p>
+                Când echipa care primește serviciul câștigă schimbul
+                de mingi, obține dreptul de a servi. Jucătorii
+                efectuează o rotație în sensul acelor de ceasornic.
+            </p>
+
+            <div class="diagram">
+                <svg viewBox="0 0 400 330"
+                     role="img"
+                     aria-label="Schema rotației în volei">
+
+                    <rect x="65" y="35" width="270" height="260"
+                          rx="8" fill="#43a047"
+                          stroke="white" stroke-width="4"/>
+
+                    <line x1="65" y1="165" x2="335" y2="165"
+                          stroke="white" stroke-width="4"/>
+
+                    <g fill="#ff9800" stroke="white" stroke-width="3">
+                        <circle cx="120" cy="95" r="23"/>
+                        <circle cx="200" cy="95" r="23"/>
+                        <circle cx="280" cy="95" r="23"/>
+                        <circle cx="120" cy="235" r="23"/>
+                        <circle cx="200" cy="235" r="23"/>
+                        <circle cx="280" cy="235" r="23"/>
+                    </g>
+
+                    <g fill="white" font-size="20"
+                       font-weight="bold" text-anchor="middle">
+                        <text x="120" y="102">4</text>
+                        <text x="200" y="102">3</text>
+                        <text x="280" y="102">2</text>
+                        <text x="120" y="242">5</text>
+                        <text x="200" y="242">6</text>
+                        <text x="280" y="242">1</text>
+                    </g>
+
+                    <path d="M310 195 Q350 165 310 130"
+                          fill="none" stroke="#0d47a1"
+                          stroke-width="5"/>
+
+                    <path d="M302 132 L315 127 L315 143 Z"
+                          fill="#0d47a1"/>
+
+                    <text x="200" y="315" text-anchor="middle"
+                          font-size="15" fill="#0d47a1"
+                          font-weight="bold">
+                        Sensul rotației
+                    </text>
+                </svg>
+            </div>
+
+            <ul class="steps">
+                <li>Poziția 2 trece în poziția 1.</li>
+                <li>Poziția 1 trece în poziția 6.</li>
+                <li>Poziția 6 trece în poziția 5.</li>
+                <li>Poziția 5 trece în poziția 4.</li>
+                <li>Poziția 4 trece în poziția 3.</li>
+                <li>Poziția 3 trece în poziția 2.</li>
+            </ul>
+
+            <div class="tip">
+                <strong>De reținut:</strong>
+                Rotația se face înainte de serviciu, iar ordinea
+                jucătorilor trebuie păstrată.
+            </div>
+
+        </article>
+
+        <!-- COMUNICAREA -->
+        <article class="guide-card">
+
+            <h3>3. Cum comunică jucătorii?</h3>
+
+            <p>
+                Comunicarea este foarte importantă. Jucătorii
+                trebuie să vorbească între ei pentru a evita
+                ciocnirile și pentru a decide cine preia mingea.
+            </p>
+
+            <ul class="steps">
+                <li><strong>„A mea!”</strong> – anunță că jucătorul va prelua mingea.</li>
+                <li><strong>„Las-o!”</strong> – îi transmite colegului să nu atingă mingea.</li>
+                <li><strong>„Ajutor!”</strong> – cere sprijinul colegilor.</li>
+                <li><strong>„Afară!”</strong> – anunță că mingea pare să iasă din teren.</li>
+                <li><strong>„Liber!”</strong> – indică faptul că mingea poate fi jucată.</li>
+            </ul>
+
+            <div class="tip">
+                <strong>Sfat:</strong>
+                Comunicați clar și din timp. O echipă care comunică
+                bine poate evita multe greșeli în timpul meciului.
+            </div>
+
+        </article>
+
+        <!-- SERVICIUL -->
+        <article class="guide-card">
+
+            <h3>4. Poziția corectă la servire</h3>
+
+            <p>
+                Serviciul este lovitura prin care începe schimbul
+                de mingi. Jucătorul trebuie să se afle în zona
+                de serviciu, în spatele liniei de fund.
+            </p>
+
+            <div class="diagram">
+                <svg viewBox="0 0 440 260"
+                     role="img"
+                     aria-label="Poziția corpului la serviciul de volei">
+
+                    <line x1="25" y1="220" x2="415" y2="220"
+                          stroke="#43a047" stroke-width="5"/>
+
+                    <circle cx="175" cy="65" r="22"
+                            fill="#ffcc80" stroke="#795548"
+                            stroke-width="2"/>
+
+                    <line x1="175" y1="88" x2="175" y2="155"
+                          stroke="#1565c0" stroke-width="10"
+                          stroke-linecap="round"/>
+
+                    <line x1="175" y1="155" x2="125" y2="215"
+                          stroke="#263238" stroke-width="9"
+                          stroke-linecap="round"/>
+
+                    <line x1="175" y1="155" x2="225" y2="215"
+                          stroke="#263238" stroke-width="9"
+                          stroke-linecap="round"/>
+
+                    <line x1="175" y1="105" x2="115" y2="75"
+                          stroke="#1565c0" stroke-width="8"
+                          stroke-linecap="round"/>
+
+                    <circle cx="95" cy="58" r="17"
+                            fill="#ff9800" stroke="white"
+                            stroke-width="3"/>
+
+                    <line x1="175" y1="105" x2="235" y2="60"
+                          stroke="#1565c0" stroke-width="8"
+                          stroke-linecap="round"/>
+
+                    <line x1="235" y1="60" x2="255" y2="43"
+                          stroke="#1565c0" stroke-width="6"
+                          stroke-linecap="round"/>
+
+                    <g fill="#0d47a1" font-size="14"
+                       font-weight="bold">
+                        <text x="8" y="25">Mingea</text>
+                        <text x="260" y="30">Brațul de lovire</text>
+                        <text x="250" y="180">Poziție stabilă</text>
+                    </g>
+
+                </svg>
+            </div>
+
+            <p><strong>Pașii pentru un serviciu corect:</strong></p>
+
+            <ul class="steps">
+                <li>Așază-te în spatele liniei de fund, fără să o calci.</li>
+                <li>Ține picioarele depărtate pentru echilibru.</li>
+                <li>Dacă lovești cu mâna dreaptă, poți pune piciorul stâng înainte.</li>
+                <li>Ține mingea în palma mâinii care nu lovește.</li>
+                <li>Aruncă mingea controlat în fața ta.</li>
+                <li>Lovește mingea cu palma fermă și trimite-o peste fileu.</li>
+            </ul>
+
+            <div class="tip">
+                <strong>Important:</strong>
+                Nu călca linia de fund în momentul lovirii mingii.
+                După serviciu, intră în teren și participă la joc.
+            </div>
+
+        </article>
+
+        <!-- PRIMIREA MINGII -->
+        <article class="guide-card">
+
+            <h3>5. Cum ținem mâinile la primirea mingii?</h3>
+
+            <p>
+                Primirea mingii se realizează de obicei cu antebrațele.
+                Această tehnică se numește preluare de jos și ajută
+                echipa să controleze mingea după serviciul sau
+                atacul adversarilor.
+            </p>
+
+            <div class="diagram">
+                <svg viewBox="0 0 440 270"
+                     role="img"
+                     aria-label="Poziția brațelor la preluarea mingii">
+
+                    <circle cx="220" cy="42" r="24"
+                            fill="#ff9800" stroke="white"
+                            stroke-width="4"/>
+
+                    <path d="M202 28 Q220 42 238 28 M202 56 Q220 42 238 56"
+                          fill="none" stroke="white" stroke-width="2"/>
+
+                    <path d="M75 185 L165 130 L220 130"
+                          fill="none" stroke="#1565c0"
+                          stroke-width="24" stroke-linecap="round"/>
+
+                    <path d="M365 185 L275 130 L220 130"
+                          fill="none" stroke="#1565c0"
+                          stroke-width="24" stroke-linecap="round"/>
+
+                    <path d="M165 130 L210 115 L230 115 L275 130"
+                          fill="none" stroke="#ffcc80"
+                          stroke-width="16" stroke-linecap="round"/>
+
+                    <line x1="165" y1="130" x2="275" y2="130"
+                          stroke="#0d47a1" stroke-width="3"
+                          stroke-dasharray="6 5"/>
+
+                    <g fill="#0d47a1" font-size="15"
+                       font-weight="bold" text-anchor="middle">
+                        <text x="220" y="205">Antebrațele formează</text>
+                        <text x="220" y="225">o suprafață dreaptă</text>
+                        <text x="220" y="250">pentru preluarea mingii</text>
+                    </g>
+
+                </svg>
+            </div>
+
+            <p><strong>Tehnica corectă de preluare:</strong></p>
+
+            <ul class="steps">
+                <li>Îndoaie ușor genunchii și înclină corpul înainte.</li>
+                <li>Unește palmele, așezând o mână peste cealaltă.</li>
+                <li>Ține degetele mari apropiate și orientate înainte.</li>
+                <li>Întinde coatele și apropie antebrațele.</li>
+                <li>Contactul cu mingea se face pe antebrațe, nu pe palme.</li>
+                <li>Folosește picioarele pentru a dirija mingea către ridicător.</li>
+            </ul>
+
+            <div class="tip">
+                <strong>Greșeală de evitat:</strong>
+                Nu îndoi coatele în momentul contactului și nu lovi
+                mingea doar din mâini. Controlează direcția cu
+                ajutorul corpului și al antebrațelor.
+            </div>
+
+        </article>
+
+    </div>
+</section>
+
+<!-- BENEFICII -->
+<section class="content" id="beneficii">
+
+    <h2>Beneficiile practicării voleiului</h2>
+
+    <p class="intro">
+        Voleiul nu este doar un joc distractiv, ci și o activitate
+        care contribuie la dezvoltarea fizică și socială.
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <div class="card-text">
+                <h3>💪 Condiție fizică</h3>
+                <p>
+                    Practicarea voleiului ajută la dezvoltarea forței,
+                    vitezei, coordonării și rezistenței. Mișcările
+                    repetate contribuie la menținerea unei bune
+                    forme fizice.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-text">
+                <h3>🤝 Lucru în echipă</h3>
+                <p>
+                    Jucătorii învață să comunice, să se ajute reciproc
+                    și să ia decizii împreună. Colaborarea este
+                    esențială pentru succesul unei echipe.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-text">
+                <h3>😊 Distracție și energie</h3>
+                <p>
+                    Voleiul este un sport atractiv, care oferă
+                    momente pline de energie și emoție. Poate fi
+                    practicat atât în sală, cât și pe plajă.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- DESPRE VOLEI -->
+<section class="content" id="despre">
+
+    <h2>De ce să alegem voleiul?</h2>
+
+    <div class="info-box">
+
+        <h3>Un sport pentru toți</h3>
+
+        <p>
+            Voleiul este un sport de echipă practicat în întreaga lume.
+            Poate fi jucat de copii, tineri și adulți, atât la nivel
+            de amatori, cât și la nivel profesionist.
+        </p>
+
+        <p>
+            Jocul dezvoltă disciplina, responsabilitatea, concentrarea
+            și respectul față de colegi și adversari. Fiecare punct
+            obținut este rezultatul efortului și colaborării întregii
+            echipe.
+        </p>
+
+        <p>
+            Prin antrenament și perseverență, jucătorii își pot
+            îmbunătăți tehnica, viteza de reacție și capacitatea
+            de a lucra împreună.
+        </p>
+
+    </div>
+</section>
+
+<!-- ANALIZA SI OPTIMIZAREA SITE-ULUI -->
+<section class="content" id="analiza">
+
+    <h2>Analiza și optimizarea site-ului</h2>
+
+    <p class="intro">
+        În urma verificării codului site-ului „Lumea Voleiului”,
+        au fost identificate și corectate câteva probleme legate
+        de imagini și de structura HTML. Mai jos sunt prezentate
+        modificările realizate și rezultatele obținute.
+    </p>
+
+    <div class="table-container">
+        <table class="analysis-table">
+
+            <thead>
+                <tr>
+                    <th>Categorie</th>
+                    <th>Problema identificată</th>
+                    <th>Soluția aplicată</th>
+                    <th>Rezultatul obținut</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1. Corectarea imaginilor</td>
+                    <td>
+                        La imaginea din rubrica „Maximum 3 atingeri”,
+                        codul HTML conținea atribute scrise greșit
+                        și repetate, precum alt și loading. Acest
+                        lucru putea provoca erori în afișarea imaginii.
+                    </td>
+                    <td>
+                        Am corectat eticheta img, am păstrat adresa
+                        corectă a imaginii și am eliminat atributele
+                        duplicate.
+                    </td>
+                    <td>
+                        Codul imaginii este acum scris corect,
+                        fără atribute repetate. Browserul poate
+                        interpreta mai ușor elementul, iar imaginea
+                        se poate afișa corespunzător.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2. Imagini – 6 jucători</td>
+                    <td>
+                        În cardul „6 jucători” era folosită o imagine
+                        care nu ilustra suficient de bine regula
+                        prezentată.
+                    </td>
+                    <td>
+                        Am înlocuit adresa imaginii cu una care
+                        prezintă jucători de volei pe teren,
+                        potrivită cu tema cardului.
+                    </td>
+                    <td>
+                        Imaginea corespunde mai bine titlului
+                        „6 jucători” și ajută vizitatorii să
+                        înțeleagă mai ușor regula printr-un
+                        exemplu vizual.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3. Structura HTML – Fileul</td>
+                    <td>
+                        Cardul „Fileul” apărea de două ori în cod,
+                        ceea ce ducea la repetarea aceleiași
+                        informații pe pagină.
+                    </td>
+                    <td>
+                        Am identificat și am eliminat blocul
+                        article care era duplicat, păstrând
+                        cardul în secțiunea potrivită.
+                    </td>
+                    <td>
+                        Informația despre fileul de volei apare
+                        o singură dată, iar pagina este mai
+                        ordonată și nu mai conține conținut repetat.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>4. Secțiunea „Poziții și tehnici”</td>
+                    <td>
+                        Secțiunea cu identificatorul id="pozitii"
+                        era deschisă de două ori, ceea ce crea
+                        o structură HTML incorectă și putea
+                        afecta organizarea conținutului.
+                    </td>
+                    <td>
+                        Am eliminat deschiderea duplicată și am
+                        păstrat o singură secțiune cu
+                        id="pozitii".
+                    </td>
+                    <td>
+                        Structura paginii este mai clară și
+                        mai corectă. Navigarea către secțiunea
+                        „Poziții și tehnici” poate funcționa
+                        fără identificatori repetați.
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>🏐 Lumea Voleiului.</p>
+    <p>Sport, energie, disciplină și lucru în echipă!</p>
+    <p>Centrul de excelență în informatică și tehnologi informaționale (CEITI)</p> 
+    <p>_Laboratorul_nr.14_
+</footer>
+
+</body>
+</html>
